@@ -1,0 +1,39 @@
+.weCanSection {
+    padding: 50px 0;
+}
+.weCanSection h4 {
+    color: #f98e00;
+}
+.weCanSection h2 {
+    text-align: left;
+    font-size: 35px;
+}
+.weCanSection img {
+    width: 100%;
+    border-radius: 15px;
+}
+.we_can_whatsapp_btn {
+    margin-top: 30px;
+}
+.whatsapp-small-btn {
+    padding: 18px 40px;
+    border-radius: 999px;
+    background: #25d366;
+    color: white;
+    transition: all 0.3s;
+}
+.we_can_whatsapp_btn_icon {
+    padding-top: 5px;
+}
+.whatsapp-small-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(37, 213, 102, 0.4);
+}
+@media only screen and (min-width: 300px) and (max-width: 500px) {
+    .weCanSection {
+        padding: 30px 0;
+    }
+    .weCanSection h2 {
+        font-size: 30px;
+    }
+}

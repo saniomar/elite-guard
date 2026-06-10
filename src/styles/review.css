@@ -1,0 +1,16 @@
+.review_div {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+}
+.review_div img {
+    width: 80px;
+    border-radius: 50%;
+}
+.review_div h4 {
+    font-size: 23px !important;
+    margin-top: 15px !important;
+}
+.review_star li {
+    display: inline-block;
+}

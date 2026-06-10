@@ -1,0 +1,22 @@
+.footer_logo {
+    width: 250px !important;
+}
+.footer_btn {
+    background-color: #f98e00 !important;
+    margin-top: 15px;
+}
+.footer_social_media ul li {
+    display: inline-block;
+    padding-right: 15px;
+}
+.footer_social_media h3 {
+    margin-top: 15px;
+}
+@media only screen and (min-width: 300px) and (max-width: 500px) {
+    .footer_logo {
+        width: 170px !important;
+    }
+    .footer_btn {
+        margin-top: 15px !important;
+    }
+}

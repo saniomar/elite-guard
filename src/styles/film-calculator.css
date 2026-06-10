@@ -1,0 +1,452 @@
+/* film-calculator.css */
+
+.film-calculator {
+  background-color: #f8f9fa;
+  padding: 3rem 0;
+  margin-top: 50px;
+}
+.section-title {
+  font-size: 1.7rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  font-size: 1.2rem;
+  color: #6c757d;
+  width: 100%;
+  text-align: center;
+}
+
+.calculator-card {
+  max-width: 1220px;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  margin: 1rem auto;
+}
+
+.calculator-header {
+  background-color: #007bff;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.calculator-header h5 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.calculator-header p {
+  font-size: 1rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.calculator-body {
+  padding: 2rem;
+}
+
+.block-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.film-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.film-options .film-option {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: white;
+}
+
+.film-options .film-option:hover {
+  border-color: #007bff;
+  box-shadow: 0 2px 10px rgba(0, 123, 255, 0.1);
+}
+
+.film-options .film-option.active {
+  border-color: #007bff;
+  background-color: #e7f1ff;
+}
+
+.film-options .film-option input[type="radio"] {
+  display: none;
+}
+
+.film-options .film-option .circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #dee2e6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.film-options .film-option.active .circle {
+  border-color: #007bff;
+}
+
+.film-options .film-option div {
+  flex: 1;
+}
+
+.film-options .film-option strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.film-options .film-option small {
+  display: block;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.film-options .film-option .checked-icon {
+  font-size: 1.2rem;
+  color: #007bff;
+  display: none;
+}
+
+.film-options .film-option.active .checked-icon {
+  display: block;
+}
+
+.feature-box {
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.feature-box h6 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.feature-box ul li {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+#msg {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+#msg.success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+#msg.error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.window-input .table {
+  margin-bottom: 0;
+}
+
+.window-input .table th {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #dee2e6;
+  padding: 0.75rem 0.5rem;
+}
+
+.window-input .table td {
+  padding: 0.75rem 0.5rem;
+  vertical-align: middle;
+}
+
+.window-input .table .row-no {
+  font-weight: 600;
+  color: #555;
+}
+
+.window-input .table input {
+  font-size: 0.95rem;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.window-input .table .btn-danger {
+  padding: 0.25rem 0.5rem;
+}
+.btn-area {
+  width: 60%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.btn-area .add-window {
+  background-color: #f1f1f1;
+  color: #333;
+  border: 1px solid #dee2e6;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-area .add-window:hover {
+  background-color: #e2e6ea;
+}
+
+.btn-area .btn-estimate {
+  background-color: #28a745;
+  color: white;
+  font-weight: 600;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-area .btn-estimate:hover {
+  background-color: #218838;
+}
+
+.price-summary .summary-box {
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 1.8rem auto;
+}
+#price-btns {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.price-summary .label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.price-summary .value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.price-summary .sub-label {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.price-summary .sub-value {
+  font-size: 0.95rem;
+  color: #999;
+}
+
+.price-summary hr {
+  margin: 1rem 0;
+}
+
+.price-summary .total-row {
+  margin-top: 1rem;
+}
+
+.price-summary .total-label {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.price-summary .total-value {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #28a745;
+}
+
+.price-summary .button-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.price-summary .btn-call {
+  background-color: #007bff;
+  color: white;
+  font-weight: 600;
+  flex: 1;
+}
+
+.price-summary .btn-call:hover {
+  background-color: #0069d9;
+}
+
+.price-summary .btn-whatsapp {
+  background-color: #25d366;
+  color: white;
+  font-weight: 600;
+  flex: 1;
+}
+
+.price-summary .btn-whatsapp:hover {
+  background-color: #20b358;
+}
+
+/* Responsive Styles */
+@media only screen and (min-width: 300px) and (max-width: 500px) {
+  .film-calculator {
+    margin-top: 30px;
+  }
+}
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.7rem;
+  }
+
+  .section-subtitle {
+    font-size: 1rem;
+  }
+
+  .calculator-card {
+    max-width: 100%;
+  }
+
+  .calculator-header {
+    padding: 1.25rem;
+  }
+
+  .calculator-header h5 {
+    font-size: 1.3rem;
+  }
+
+  .calculator-body {
+    padding: 1.5rem;
+  }
+
+  .film-options {
+    grid-template-columns: 1fr;
+  }
+
+  .film-options .film-option {
+    padding: 0.75rem;
+  }
+
+  .film-options .film-option .circle {
+    width: 35px;
+    height: 35px;
+  }
+
+  .feature-box {
+    padding: 1.25rem;
+  }
+
+  .window-input {
+    overflow-x: auto;
+  }
+
+  .window-input .table {
+    min-width: 400px; /* Ensure table scrolls on small screens */
+  }
+
+  .window-input .table th,
+  .window-input .table td {
+    padding: 0.5rem 0.3rem;
+  }
+
+  .window-input .table input {
+    font-size: 0.9rem;
+    padding: 0.4rem;
+  }
+#price-btns {
+  width: 100%;
+  flex-direction: column;
+  gap: 1rem;
+}
+#price-btns .col-6 {
+    width: 100%;
+  }
+  #price-btns .col-6 a {
+    width: 100%;
+    text-align: center;
+  }
+  .price-summary .summary-box {
+    padding: 1.25rem;
+  }
+
+  .price-summary .button-row {
+    flex-direction: column;
+  }
+  .btn-area {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+  }
+  .btn-area button {
+    width: 90%;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .calculator-header {
+    padding: 1rem;
+  }
+
+  .calculator-body {
+    padding: 1rem;
+  }
+
+  .block-title {
+    font-size: 1.1rem;
+  }
+
+  .film-options .film-option {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .film-options .film-option div strong {
+    font-size: 0.95rem;
+  }
+
+  .film-options .film-option div small {
+    font-size: 0.8rem;
+  }
+
+  .feature-box ul li {
+    font-size: 0.9rem;
+  }
+
+  .btn-area button {
+    font-size: 0.95rem;
+  }
+
+  .price-summary .total-label,
+  .price-summary .total-value {
+    font-size: 1rem;
+  }
+
+  .price-summary .button-row {
+    flex-direction: column;
+  }
+}
